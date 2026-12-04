@@ -1,0 +1,10 @@
+{
+  "product_base": "5534521",
+  "benchmark_base": "89fade92f7ad01073d950b76d74cde0bb67e7411",
+  "files": {
+    "README.md": {
+      "bytes": 1679,
+      "sha256": "889c4e44291161c66e7a9f10ae36df32dbdf01ac1dbde0f1391b326d0cae0a18"
+    }
+  }
+}
