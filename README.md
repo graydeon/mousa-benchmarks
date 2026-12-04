@@ -1,5 +1,10 @@
 # Mousa benchmarks
 
+**Final update, 2026-12-03:** This benchmark repository is being archived.
+The [final recall comparison](results/2026-12-03-final-ripgrep/) reports
+how agents did with ripgrep and with Mousa query. [Mousa](https://github.com/graydeon/mousa)
+continues as a simple memory tool.
+
 Public benchmark results, comparison dependencies, and reproduction guidance for [Mousa](https://github.com/graydeon/mousa).
 
 These are development measurements, including failed experiments and limitations. They do not establish general superiority over other retrieval systems.
